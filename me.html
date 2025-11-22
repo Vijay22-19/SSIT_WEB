@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="me.css">
+
+  <!-- Fav icon (optional) -->
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">YourName</a>
+
+      <nav class="nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">🌙</button>
+      </nav>
+
+      <button id="menuToggle" class="menu-btn" aria-label="Toggle menu">
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Hi — I'm <span class="accent">Your Name</span></h1>
+          <p class="lead">A software engineer / designer who builds delightful web experiences. I specialize in front-end development, accessible UI and ML experiments.</p>
+          <div class="cta-row">
+            <a href="#projects" class="btn primary">See my work</a>
+            <a href="#contact" class="btn outline">Get in touch</a>
+          </div>
+          <ul class="hero-meta">
+            <li>📍 Bengaluru, India</li>
+            <li>✉️ <a href="mailto:your.email@example.com">your.email@example.com</a></li>
+            <li>💼 Open to freelance & full-time</li>
+          </ul>
+        </div>
+
+        <div class="hero-card" aria-hidden="true">
+          <!-- simple profile / illustration -->
+          <div class="profile-photo">
+            <!-- replace with <img src="..." alt=""> if you have a photo -->
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img">
+              <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#6C6CE5"/><stop offset="1" stop-color="#9C7CF2"/></linearGradient></defs>
+              <rect width="200" height="200" rx="20" fill="url(#g)"/>
+              <g transform="translate(30,35)" fill="#fff">
+                <circle cx="70" cy="40" r="28" opacity="0.95"></circle>
+                <rect x="12" y="85" width="116" height="55" rx="10"></rect>
+              </g>
+            </svg>
+          </div>
+          <div class="card-stats">
+            <div><strong>10+</strong><span>Projects</span></div>
+            <div><strong>5</strong><span>Years</span></div>
+            <div><strong>100%</strong><span>Client sats.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+          <div>
+            <p>I build web apps with a focus on performance, accessibility, and delightful UI. I enjoy turning complex problems into simple, elegant interfaces and learning about ML and data visualisation on the side.</p>
+            <ul class="about-list">
+              <li><strong>Role:</strong> Software Engineer</li>
+              <li><strong>Specialties:</strong> React, Django, TensorFlow, UI/UX</li>
+              <li><strong>Interests:</strong> LLMs, Computer Vision, Teaching</li>
+            </ul>
+            <a class="btn primary" href="#contact">Hire me</a>
+          </div>
+          <div class="skills-pills">
+            <div class="pill">HTML</div>
+            <div class="pill">CSS</div>
+            <div class="pill">JavaScript</div>
+            <div class="pill">React</div>
+            <div class="pill">Django</div>
+            <div class="pill">TensorFlow</div>
+            <div class="pill">Gradio</div>
+            <div class="pill">Docker</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Selected Projects</h2>
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Sample project cards (customize/duplicate as needed) -->
+          <article class="project-card">
+            <img src="https://via.placeholder.com/600x360?text=Project+1" alt="Project 1 screenshot">
+            <div class="project-body">
+              <h3>Skin Cancer Classifier</h3>
+              <p>Convolutional Neural Network using Keras trained on ISIC to classify skin lesion types. Includes Gradio UI for inference.</p>
+              <div class="project-actions">
+                <button class="btn small" data-project='{"title":"Skin Cancer Classifier","desc":"CNN + VGG19 training on ISIC with Gradio UI. Techniques: transfer learning, augmentation, class weights."}'>Details</button>
+                <a class="btn outline small" href="#" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="https://via.placeholder.com/600x360?text=Project+2" alt="Project 2 screenshot">
+            <div class="project-body">
+              <h3>Loan Status Predictor</h3>
+              <p>ANN-based model for predicting loan status with preprocessing pipeline, feature-engineering, and a Django frontend.</p>
+              <div class="project-actions">
+                <button class="btn small" data-project='{"title":"Loan Status Predictor","desc":"ANN model with explainability, deployed with Django and a simple admin UI."}'>Details</button>
+                <a class="btn outline small" href="#" target="_blank" rel="noopener">Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="https://via.placeholder.com/600x360?text=Project+3" alt="Project 3 screenshot">
+            <div class="project-body">
+              <h3>Interactive Quiz App</h3>
+              <p>Full-featured quiz platform built in Django with teacher/staff panels, dynamic question generation and CSV import/export.</p>
+              <div class="project-actions">
+                <button class="btn small" data-project='{"title":"Interactive Quiz App","desc":"Django app with admin dashboard, user roles, quiz generation and reporting."}'>Details</button>
+                <a class="btn outline small" href="#" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section light">
+      <div class="container">
+        <h2 class="section-title">Skills & Tools</h2>
+        <div class="skills-grid">
+          <div class="skill">
+            <div class="skill-name">JavaScript</div>
+            <div class="skill-bar"><span style="width:90%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-name">Python</div>
+            <div class="skill-bar"><span style="width:95%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-name">TensorFlow / Keras</div>
+            <div class="skill-bar"><span style="width:80%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-name">Django</div>
+            <div class="skill-bar"><span style="width:85%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-grid">
+          <form id="contactForm" class="contact-form" novalidate>
+            <label>
+              <span>Your name</span>
+              <input type="text" name="name" required placeholder="Your full name">
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required placeholder="you@example.com">
+            </label>
+
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+            </label>
+
+            <div class="form-row">
+              <button type="submit" class="btn primary">Send message</button>
+              <small class="form-note">Or email me at <a href="mailto:your.email@example.com">your.email@example.com</a></small>
+            </div>
+          </form>
+
+          <div class="contact-card">
+            <h3>Let's work together</h3>
+            <p>Available for freelance projects and full-time roles. I love building user-first products and teaching workshops.</p>
+            <ul class="contact-list">
+              <li>📍 Bengaluru</li>
+              <li>📧 your.email@example.com</li>
+              <li>🔗 <a href="#" target="_blank" rel="noopener">LinkedIn</a> • <a href="#" target="_blank" rel="noopener">GitHub</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Your Name — Built with ❤️ · <a href="#home">Back to top</a></p>
+    </div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">✕</button>
+      <h3 id="modalTitle">Project title</h3>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+  <script src="me.js"></script>
+</body>
+</html>

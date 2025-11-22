@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <h2>Welcome to Mevi Canteen</h2>
+
+  <div class="container">
+    <label for="">Select Items</label>
+    <select name="" id="items">
+      <option value="0"> </option>
+      <option value="15">Tea -₹15</option>
+      <option value="15">Coffee -₹15</option>
+      <option value="40">Rice Bath -₹40</option>
+      <option value="50">poori Sagu -₹50</option>
+      <option value="60">Fried Rice –₹60</option>
+      <option value="70">Masala Dosa -₹70</option>
+      <option value="20">Idli -₹20</option>
+    </select>
+
+    <label for="">Quantity</label>
+    <input type="number" name="" id="qty" value="1" min="1">
+    <button onclick="addItems()" >Add to Bill</button>
+
+    
+  </div>
+
+  <div class="box">
+    <table id="tablebill">
+      <thead>
+      <tr>
+        <th>Item</th>
+        <th>Qty</th>
+        <th>Price</th>
+        <th>total</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+    </table>
+  </div>
+
+  <div class="total-box">
+     Grand Total : ₹ <span id="grandtotal">0</span>
+  </div>
+ 
+  <a href="boot.html">click here to go to next page</a>
+  <script src="script.js"></script>
+</body>
+</html>
